@@ -1,0 +1,65 @@
+[
+  {
+    "source_file": "invoice-101-copy.png",
+    "status": "valid",
+    "db_action": "duplicate",
+    "review_reasons": [],
+    "fields": {
+      "invoice_number": "TNM-101",
+      "vendor": "ACME OFFICE SUPPLIES",
+      "invoice_date": "2026-10-01",
+      "currency": "INR",
+      "subtotal": "1200.50",
+      "tax": "216.09",
+      "total": "1416.59"
+    }
+  },
+  {
+    "source_file": "invoice-101.png",
+    "status": "valid",
+    "db_action": "duplicate",
+    "review_reasons": [],
+    "fields": {
+      "invoice_number": "TNM-101",
+      "vendor": "Acme Office Supplies",
+      "invoice_date": "2026-10-01",
+      "currency": "INR",
+      "subtotal": "1200.50",
+      "tax": "216.09",
+      "total": "1416.59"
+    }
+  },
+  {
+    "source_file": "invoice-102.png",
+    "status": "valid",
+    "db_action": "duplicate",
+    "review_reasons": [],
+    "fields": {
+      "invoice_number": "TNM-102",
+      "vendor": "Beta Print Studio",
+      "invoice_date": "2026-10-02",
+      "currency": "INR",
+      "subtotal": "1500.00",
+      "tax": "270.00",
+      "total": "1770.00"
+    }
+  },
+  {
+    "source_file": "invoice-103-review.png",
+    "status": "needs_review",
+    "db_action": null,
+    "review_reasons": [
+      "invoice_date: unreadable date '[not supplied]'",
+      "amounts: subtotal 1000.00 + tax 180.00 = 1180.00, but total is 1170.00"
+    ],
+    "fields": {
+      "invoice_number": "TNM-103",
+      "vendor": "Gamma Paper Co",
+      "invoice_date": null,
+      "currency": "INR",
+      "subtotal": "1000.00",
+      "tax": "180.00",
+      "total": "1170.00"
+    }
+  }
+]

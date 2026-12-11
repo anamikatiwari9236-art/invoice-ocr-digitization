@@ -1,0 +1,7 @@
+valid         inserted   invoice-101-copy.png
+valid         duplicate  invoice-101.png
+valid         inserted   invoice-102.png
+needs_review  -          invoice-103-review.png
+
+Report: sample_output\report.json
+Database: invoices.db

@@ -1,0 +1,4 @@
+# Generated files
+invoices.db
+__pycache__/
+.pytest_cache/
