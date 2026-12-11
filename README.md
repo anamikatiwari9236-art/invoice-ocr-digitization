@@ -144,6 +144,7 @@ transactions could end up waiting on each other (a deadlock), and certificate ge
 
 **My work:** I traced the workflow dependencies to find where the access order differed. I then corrected
 the execution order and the database access flow so that every operation touches the records in the same
-order. Certificate generation now runs only after the required Audit and ARC records are committed.
+order. Certificate generation now runs only after the required Audit and ARC records are committed. I tested
+the fix, then repeated the tests to confirm the deadlock no longer occurred and the workflow ran correctly.
 
-**Team's work:** [one line: e.g. who reported it, who reviewed the fix, or who tested it, or write "I handled this on my own."]
+**Team's work:** My senior identified and reported the issue and assigned it to me for investigation and resolution.
